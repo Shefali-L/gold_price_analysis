@@ -7,9 +7,9 @@ An exploratory data analysis (EDA) project examining 22 years of daily gold pric
 ## 📌 Table of Contents
 - [Project Overview](#-project-overview)
 - [Dataset Summary](#-dataset-summary)
-- [Tools & Technologies](#-tools--technologies)
 - [Project Structure](#-project-structure)
 - [Key Market Trends & Insights](#-key-market-trends--insights)
+- [Power BI Report](#-power-bi-dashboard)
 - [How to Run This Project](#-how-to-run-this-project)
 - [Recommendations](#-recommendations)
 - [Author & Contact](#-author--contact)
@@ -36,7 +36,7 @@ Gold is traditionally viewed as a safe-haven asset during times of economic unce
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Tools Used
 
 1. **Python (Pandas):** Data loading, handling null values, and standardizing column naming (`snake_case`).
 2. **PostgreSQL:** Executing relational SQL queries for gap detection, annual high/low calculations, and monthly aggregate trends.
@@ -75,6 +75,16 @@ Gold is traditionally viewed as a safe-haven asset during times of economic unce
 
 ---
 
+## 📊 Power BI Dashboard
+The included .pbix file provides an interactive visual dashboard featuring:
+* It shows fluctuations in gold prices.
+* It shows Year Over Year growth rate.
+* Volatility Analysis.
+  
+![Power BI Dashboard Preview](power_bi_image1.png)
+![Power BI Dashboard Preview](power_bi_image2.png)
+
+---
 
 ## 🚀 How to Run This Project
 ### 1. Python Analysis (Jupyter Notebook)
@@ -102,7 +112,6 @@ jupyter notebook gold_price_analysis.ipynb
 * Download and install Power BI Desktop.
 * Open gold_price_analysis.pbix to interact with the visualizations.
 
-!Power BI Dashboard Preview("C:\Users\shefa\OneDrive\Documents\MY DOCS\PROJECT Customer Shopping Behavior Analysis\Screenshot 2026-07-21 160340.png")
 
 ---
 
