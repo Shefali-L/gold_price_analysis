@@ -82,6 +82,9 @@ The included .pbix file provides an interactive visual dashboard featuring:
 * Volatility Analysis.
   
 ![Power BI Dashboard Preview](power_bi_image1.png)
+
+---
+
 ![Power BI Dashboard Preview](power_bi_image2.png)
 
 ---
